@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sample Web Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ===== CSS ===== -->
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background-color: #1e90ff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 12px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #1e90ff;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .box {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+        }
+
+        button {
+            padding: 10px 15px;
+            background-color: #1e90ff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0f6fdc;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Sample Website</h1>
+    <p>HTML + CSS + JavaScript</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="box">
+        <h2>About</h2>
+        <p>This is a simple web page created using HTML, CSS, and JavaScript.</p>
+    </div>
+
+    <div class="box">
+        <h2>JavaScript Demo</h2>
+        <p id="message">Click the button to change this text.</p>
+        <button onclick="changeText()">Click Me</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Sample Website</p>
+</footer>
+
+<!-- ===== JavaScript ===== -->
+<script>
+    function changeText() {
+        document.getElementById("message").innerText =
+            "Text changed using JavaScript!";
+    }
+</script>
+
+</body>
+</html>
